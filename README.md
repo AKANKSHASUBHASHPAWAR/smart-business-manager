@@ -8,6 +8,20 @@ Smart Business Manager helps small businesses monitor sales, manage inventory, t
 
 The application transforms business records into meaningful insights to support better decision-making.
 
+## 📸 Application Preview
+
+### Main Dashboard
+![Dashboard](assets/Dashboard.png)
+
+### Dashboard Analytics
+![Dashboard Analytics](assets/Dashboard1.png)
+
+### Sales Analytics
+![Sales Analytics](assets/plot-image.png)
+
+### Business Analytics
+![Business Analytics](assets/plot-image%20(1).png)
+
 ## ✨ Key Features
 
 ### 📊 Business Dashboard
